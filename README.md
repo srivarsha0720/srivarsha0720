@@ -76,7 +76,7 @@ I have hands-on experience working with modern frontend and backend technologies
 <p align="center">
 <table align="center">
 <tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=firebase"/><br/>Firebase</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=mongodb"/><br/>MongoDB</td>
 <td align="center"><img src="https://skillicons.dev/icons?i=supabase"/><br/>Supabase</td>
 </tr>
 </table>
